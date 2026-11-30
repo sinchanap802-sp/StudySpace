@@ -1,0 +1,1 @@
+export default function Footer(){return <footer className="footer"><b>StudySpace ✳</b><span>A little progress every day adds up.</span><small>Student learning project · 2026</small></footer>}
